@@ -4,7 +4,7 @@ This repository provides a Python implementation of a quantitative model for est
 
 ---
 
-## Overview
+## 🔍 Overview
 
 Given a library with:
 
@@ -21,24 +21,32 @@ The script implements a coupon‑collector–style model with Poissonization and
 
 ---
 
-## Installation
+## 🚀 Installation
+
+**Clone the Repo**
 
 Requires Python ≥3.8 with no non‑standard dependencies (only `numpy`).
 
 ```bash
-git clone https://github.com/PlesaLab/Oversampling_model.git
-cd Oversampling_model
+git clone git@github.com:SynPlexity/oversampling_model.git
+cd oversampling_model
 pip install numpy
 ```
 
 ---
 
-## Usage
+## 💻 Usage
 
 ### Compute number of samples needed for desired coverage
 
 ```bash
-python oversampling.py --N 1536 --fidelity 0.30 --gini 0.40 t_for_coverage --coverage 0.95 --prob 0.95
+python oversampling.py \
+  --N 1536 \
+  --fidelity 0.30 \
+  --gini 0.40 \
+  t_for_coverage \
+  --coverage 0.95 \
+  --prob 0.95
 ```
 
 **Output example:**
@@ -55,7 +63,13 @@ At t, E[coverage]=0.957693  Var=2.187476e-05
 ### Compute coverage guaranteed for a given sample size
 
 ```bash
-python oversampling.py --N 1536 --fidelity 0.30 --gini 0.40 coverage_for_t --t 1E5 --prob 0.95
+python oversampling.py \
+  --N 1536 \
+  --fidelity 0.30 \
+  --gini 0.40 \
+  coverage_for_t \
+  --t 1E5 \
+  --prob 0.95
 ```
 
 **Output example:**
@@ -69,7 +83,7 @@ E[coverage]=0.996523  Var=2.062565e-06
 
 ---
 
-## Model Details
+## 🛠️ Model Details
 
 - **Fidelity (`f`)** acts as a multiplicative penalty: only a fraction `f` of draws are usable (so effective sampling = `f × t`).
 - **Non‑uniformity (Gini)** is achieved via a lognormal representation tuned by bisection to match the specified Gini value.
@@ -96,16 +110,17 @@ where $𝐶_𝑡$ is the coverage fraction observed after sampling `t` molecules
 
 ---
 
-## Notes
+## 🗂️ Notes
 
 - The algorithm uses 400 aggregate bins by default (`--K`) for speed; increase this for very high `N` or extreme `Gini` values.
 
 
 ---
 
-## License
-
-MIT License © 2025 Plesa Lab @ University of Oregon
+## ⚙️ Maintainers
+ 
+- Karl Romanowicz (karl@synplexity.com)
+- Calin Plesa (calin@synplexity.com)
 
 ---
 
