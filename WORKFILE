@@ -1,6 +1,68 @@
 ### Working examples for oversampling model
 
-# -----
+# ----- UCB_DEEP_COMBINED_DATA
+
+## Compute coverage guaranteed for given sample size
+
+# -- Lib1 SAM: 81,056 unique genes, 11.5% perfect reads, 0.31 gini, 889,564 mapped reads
+# -- Measured coverage of perfect genes = 65.1%; modeled coverage = 65.2%
+```
+# Code to run model:
+python oversampling.py \
+    --N 81056 \
+    --fidelity 0.115 \
+    --gini 0.31 \
+    coverage_for_t \
+    --t 889564 \
+    --prob 0.95
+
+### ----- OUTPUT ------- (modeled 65.2% unique perfects coverage)
+[coverage_for_t]
+N=81,056  fidelity=0.1150  gini=0.3100  K=400
+At t=889,564.000, guaranteed coverage (p>=0.950) = 0.651813
+E[coverage]=0.654361  Var=2.400698e-06
+```
+
+# -- Lib2 SAM: 68,796 unique genes, 9.3% perfect reads, 0.31 gini, 911,768 mapped reads
+# -- Measured coverage of perfect genes = 64.9%; modeled coverage = 65.1%
+```
+# Code to run model:
+python oversampling.py \
+    --N 68796 \
+    --fidelity 0.095 \
+    --gini 0.31 \
+    coverage_for_t \
+    --t 911768 \
+    --prob 0.95
+
+### ----- OUTPUT ------- (modeled 65.1% unique perfects coverage)
+[coverage_for_t]
+N=68,796  fidelity=0.0950  gini=0.3100  K=400
+At t=911,768.000, guaranteed coverage (p>=0.950) = 0.650830
+E[coverage]=0.653598  Var=2.831647e-06
+```
+
+# -- Lib3 SAM: 64,449 unique genes, 11.8% perfect reads, 0.33 gini, 665,705 mapped reads
+# -- Measured coverage of perfect genes = 62.5%; modeled coverage = 63.2%
+```
+# Code to run model:
+python oversampling.py \
+    --N 64449 \
+    --fidelity 0.118 \
+    --gini 0.33 \
+    coverage_for_t \
+    --t 665705 \
+    --prob 0.95
+
+### ----- OUTPUT ------- (modeled 65.1% unique perfects coverage)
+[coverage_for_t]
+N=64,449  fidelity=0.1180  gini=0.3300  K=400
+At t=665,705.000, guaranteed coverage (p>=0.950) = 0.632490
+E[coverage]=0.635360  Var=3.044358e-06
+```
+
+### ----------------------------
+
 
 ### UCB scFv 300x300 Combinatoral Libraries
 
@@ -70,6 +132,8 @@ At t, E[coverage]=0.951306  Var=6.301316e-07
 ```
 
 # ----------------------------------------------------------------------------------------
+
+# ----- UCB_SHALLOW_DATA
 
 ## Compute coverage guaranteed for given sample size
 
