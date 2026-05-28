@@ -196,3 +196,30 @@ E[coverage]=0.635360  Var=3.044358e-06
 
 # -----
 
+# Test Example for Coverage Depth
+
+```bash
+python oversampling.py \
+  --N 1000 \
+  --fidelity 0.50 \
+  --gini 0.40 \
+  t_for_coverage \
+  --coverage 0.95 \
+  --prob 0.95
+
+python oversampling.py \
+  --N 10000 \
+  --fidelity 0.69 \
+  --gini 0.40 \
+  t_for_coverage \
+  --coverage 0.95 \
+  --prob 0.95
+
+python oversampling.py \
+  --N 50000 \
+  --fidelity 0.50 \
+  --gini 0.40 \
+  t_for_coverage \
+  --coverage 0.95 \
+  --prob 0.95
+```
