@@ -124,4 +124,14 @@ where $𝐶_𝑡$ is the coverage fraction observed after sampling `t` molecules
 
 ---
 
+---
 
+## 🔒 Proprietary Software & Copyright
+
+**Confidential — For Authorized Internal Use Only**
+
+Copyright © 2026 SynPlexity, Inc. All rights reserved.
+
+This repository contains proprietary software developed for SynPlexity, Inc. Unauthorized use, reproduction, modification, or distribution is prohibited without prior written authorization.
+
+Third-party software dependencies remain subject to their respective licenses.
